@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Raleway", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Spectral", Georgia, serif;
+  --font-mono: "Karla", ui-monospace, monospace;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+:root {
+  --radius: 0.625rem;
+  /* Brand: white background */
+  --background: #ffffff;
+  /* Brand: near-black #071719 */
+  --foreground: #071719;
+  --card: #ffffff;
+  --card-foreground: #071719;
+  --popover: #ffffff;
+  --popover-foreground: #071719;
+  /* Brand: primary teal #008081 */
+  --primary: #008081;
+  --primary-foreground: #ffffff;
+  /* Brand: light gray #E2E3E4 */
+  --secondary: #E2E3E4;
+  --secondary-foreground: #071719;
+  --muted: #f4f4f5;
+  /* Brand: medium gray #AFAFAF */
+  --muted-foreground: #71717a;
+  --accent: #f4f4f5;
+  --accent-foreground: #071719;
+  --destructive: #dc2626;
+  /* Brand: light gray border */
+  --border: #E2E3E4;
+  --input: #E2E3E4;
+  --ring: #008081;
+  /* Charts use brand teal + business line colors */
+  --chart-1: #008081;
+  --chart-2: #059669;
+  --chart-3: #D97706;
+  --chart-4: #7C3AED;
+  --chart-5: #dc2626;
+  /* Sidebar: dark navy #002B36 */
+  --sidebar: #002B36;
+  --sidebar-foreground: #E2E3E4;
+  --sidebar-primary: #008081;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #073642;
+  --sidebar-accent-foreground: #E2E3E4;
+  --sidebar-border: #073642;
+  --sidebar-ring: #008081;
+}
+
+.dark {
+  --background: #071719;
+  --foreground: #E2E3E4;
+  --card: #002B36;
+  --card-foreground: #E2E3E4;
+  --popover: #002B36;
+  --popover-foreground: #E2E3E4;
+  --primary: #008081;
+  --primary-foreground: #ffffff;
+  --secondary: #073642;
+  --secondary-foreground: #E2E3E4;
+  --muted: #073642;
+  --muted-foreground: #AFAFAF;
+  --accent: #073642;
+  --accent-foreground: #E2E3E4;
+  --destructive: #dc2626;
+  --border: rgba(255,255,255,0.1);
+  --input: rgba(255,255,255,0.15);
+  --ring: #008081;
+  --chart-1: #008081;
+  --chart-2: #059669;
+  --chart-3: #D97706;
+  --chart-4: #7C3AED;
+  --chart-5: #dc2626;
+  --sidebar: #071719;
+  --sidebar-foreground: #E2E3E4;
+  --sidebar-primary: #008081;
+  --sidebar-primary-foreground: #E2E3E4;
+  --sidebar-accent: #002B36;
+  --sidebar-accent-foreground: #E2E3E4;
+  --sidebar-border: rgba(255,255,255,0.1);
+  --sidebar-ring: #008081;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3 {
+    font-family: "Spectral", Georgia, serif;
+    font-weight: 700;
+  }
+}
